@@ -1,6 +1,6 @@
 # Data Serialization and Configuration Formats
 
-A walkthrough of how structured data is turned into a form that can be stored or sent, and how configuration files — INI, XML, JSON, YAML, and TOML — record settings that people can read and edit. Also covers data serialization with CSV, Pickle, and Protocol Buffers.
+A beginner-friendly guide to the most common ways programs save, send, and receive structured data — and how human-readable configuration files store the settings that control how software behaves.
 
 ## Overview
 

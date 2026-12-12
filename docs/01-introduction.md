@@ -66,14 +66,6 @@ Formats marked with **†** also appear in the serialization table above because
 
 > **†** Dual-purpose format — also widely used as a general-purpose data serialization format.
 
-## What This Series Covers
-
-The remaining chapters walk through the most common formats one at a time, with syntax examples, practical tips, and working code:
-
-1. **Configuration formats** — INI, XML, JSON, YAML, and TOML.
-2. **Validation** — checking JSON and YAML data against schemas.
-3. **Data serialization** — CSV, Pickle, and Protocol Buffers with Python examples.
-
 ---
 
 [Next: INI Files →](02-ini-files.md)
